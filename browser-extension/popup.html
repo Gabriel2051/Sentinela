@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sentinela Escudo de Links</title>
+    <style>
+      body {
+        width: 300px;
+        margin: 0;
+        padding: 14px;
+        font-family: Inter, system-ui, sans-serif;
+        background: #0b1120;
+        color: #f8fafc;
+      }
+      h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      .url {
+        font-size: 11px;
+        color: #94a3b8;
+        word-break: break-all;
+        margin-bottom: 10px;
+      }
+      .status {
+        font-size: 12px;
+        padding: 8px 10px;
+        border-radius: 8px;
+        background: #182235;
+        border: 1px solid #263449;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sentinela — Escudo de Links</h1>
+    <div id="url" class="url">Carregando aba atual…</div>
+    <div id="result" class="status">Analisando localmente…</div>
+    <script src="popup.js"></script>
+  </body>
+</html>

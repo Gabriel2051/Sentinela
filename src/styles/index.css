@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0B1120;
+    color: #F8FAFC;
+    font-family: 'Inter', 'Geist', 'Roboto', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #263449 #0B1120;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #0B1120;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #263449;
+    border-radius: 4px;
+  }
+}
+
+.sentinela-card {
+  background-color: #182235;
+  border: 1px solid #263449;
+  border-radius: 0.75rem;
+}
+
+.sentinela-card-interactive {
+  background-color: #182235;
+  border: 1px solid #263449;
+  border-radius: 0.75rem;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.sentinela-card-interactive:hover {
+  border-color: #3B82F6;
+  background-color: #1F2C44;
+}

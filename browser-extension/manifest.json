@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Sentinela — Escudo de Links",
+  "version": "0.1.0",
+  "description": "Analisa manualmente a URL da aba atual com heurísticas locais sem coletar histórico de navegação.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sentinela Escudo de Links"
+  }
+}

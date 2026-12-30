@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Builds
+dist/
+src-tauri/target/
+
+# Banco local e logs de execução
+*.db
+*.db-shm
+*.db-wal
+*.log
+logs/
+
+# Ambiente e IDE
+.env
+.env.local
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
